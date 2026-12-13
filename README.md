@@ -7,7 +7,7 @@
 </p>
 
 - 📍 Living in Belo Horizonte, Minas Gerais, Brazil
-- 💼 Mid-level Software Engineer
+- 💼 Software Engineer
 - 📱 Contact [Linkedin](https://www.linkedin.com/in/caio-lucas-3886a4140/)
 
 ![My Skills](https://skillicons.dev/icons?i=aws,azure,dynamodb,docker,elasticsearch,git,github,githubactions,gitlab,gradle,grafana,idea,java,jenkins,kafka,kotlin,kubernetes,maven,mongodb,mysql,postgres,postman,redis,spring,sqlite,terraform,git&theme=dark)
